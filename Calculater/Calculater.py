@@ -1,13 +1,11 @@
-import math 
+
 try:
 
     num1 = float (input("Enter 1st number..."))
     num2 = float(input("Enter 2nd number..."))
 except ValueError:
     print ("Enter a valid input ")
-
-
-
+    exit()
 def add(num1, num2):
     return num1+num2
 def sub(num1, num2):
@@ -35,7 +33,7 @@ print ("PLease select operation -\n"
        "4. Divide \n"
        "5. Power \n")
 
-choice = int(input("Select option (1-5): "))  
+choice = input("Select option (1-5): ").strip() 
 if choice ==1:
     print (num1,"+", num2, "=" ,add(num1,num2))
 elif choice ==2:
