@@ -1,6 +1,13 @@
 import math 
-num1 = float (input("Enter 1st number..."))
-num2 = float(input("Enter 2nd number..."))
+try:
+
+    num1 = float (input("Enter 1st number..."))
+    num2 = float(input("Enter 2nd number..."))
+except ValueError:
+    print ("Enter a valid input ")
+
+
+
 def add(num1, num2):
     return num1+num2
 def sub(num1, num2):
@@ -9,7 +16,7 @@ def mul(num1, num2):
     return num1*num2
 def div(num1, num2):
     try:
-       return num1//num2
+       return num1/num2
     except ZeroDivisionError:
         return "Error: Cant devide by Zero"
 def power(num1, num2):
@@ -36,7 +43,7 @@ elif choice ==2:
 elif choice ==3:
     print (num1,"*", num2, "=" ,mul(num1,num2))
 elif choice ==4:
-    print (num1,"//", num2, "=", div(num1,num2))
+    print (num1,"/", num2, "=", div(num1,num2))
 elif choice ==5:
     print (num1,"**", num2, "=" ,power(num1,num2))
 else: 
