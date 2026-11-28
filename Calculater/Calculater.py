@@ -13,7 +13,14 @@ def div(num1, num2):
     except ZeroDivisionError:
         return "Error: Cant devide by Zero"
 def power(num1, num2):
-    return num1**num2
+    if num1 <0 and not num2.is_integer():
+        return "Error: Negetive number with decimal power can't define"
+    try: 
+        return num1**num2
+    except ZeroDivisionError:
+        return "Error: cant define power of zero"
+    except OverflowError:
+        return "Power is too big "
 print ("PLease select operation -\n"
        "1. Addition \n"
        "2. Substraction \n"
